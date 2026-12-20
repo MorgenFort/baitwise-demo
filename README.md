@@ -20,6 +20,9 @@ is shipped here.
   previews; published content can be selected for new campaigns and rendered by the server.
 - **Email triage:** import validated Trigger-VT-1 reports, review cautious VT-based verdicts and
   record manual dispositions. No email body or attachment enters the platform.
+- **Advanced capability grants:** owners/admins can grant or revoke training authoring, content
+  authoring and triage review for individual non-owner members. Grants are additive, audited,
+  enforced by both Edge Functions and PostgreSQL RLS, and cleared on role change.
 
 The demo uses the safe in-app test-inbox transport. It records real simulation events and training
 completion in Postgres; it does not send external email, SMS, or phone messages.
