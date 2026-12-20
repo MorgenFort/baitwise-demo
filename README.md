@@ -2,21 +2,28 @@
 
 **Open the live demo:** <https://morgenfort.github.io/baitwise-demo/>
 
-This public repository contains only the compiled frontend for the BaitWise by MorgenFort live
-demo. The frontend uses a dedicated Supabase project through its browser-safe publishable key.
-All privileged operations run in authenticated Supabase Edge Functions; no server secret is
-shipped here.
+This public repository contains only the compiled BaitWise by MorgenFort frontend. It uses a
+dedicated Supabase project with its browser-safe publishable key. No service-role or secret key
+is shipped here.
 
-The interface supports **English and Simplified Chinese**. Use the language switch on the sign-in
-screen or at the top of the workspace. Demo account credentials are shared privately with the
-MorgenFort team and are not stored in this public repository.
+## Included product modules
 
-The workspace uses the safe in-app test-inbox transport. It records real simulation events and
-training completion in Postgres, but sends no external email, SMS, or phone messages.
+- Real multi-tenant authentication, invitations, member roles, suspension and audit history.
+- Campaign creation, real recipients, server-side safe test-inbox delivery and signed tracking.
+- English and Simplified Chinese staff interface.
+- **Reports:** real participation metrics, filters, prior-period comparisons, observed-risk mix,
+  trends, CSV exports and print/save-as-PDF layout.
+- **Training academy:** owner/admin course studio for bilingual chapters, question bank, link/text
+  materials, publication and assignment; learner My training with deadlines, attempts, server-side
+  grading and feedback.
+- **Content studio:** bilingual structured email templates and education landing pages with safe
+  previews; published content can be selected for new campaigns and rendered by the server.
+- **Email triage:** import validated Trigger-VT-1 reports, review cautious VT-based verdicts and
+  record manual dispositions. No email body or attachment enters the platform.
 
-The **Reports** page calculates executive and training metrics from those real tenant-scoped
-rows. It includes date/department/campaign filters, previous-period comparisons, monthly trends,
-an explicitly documented observed-risk heuristic, and CSV exports. It does not use prototype
-synthetic data for live results.
+The demo uses the safe in-app test-inbox transport. It records real simulation events and training
+completion in Postgres; it does not send external email, SMS, or phone messages.
 
-Source and deployment documentation live in the private `MorgenFort/baitwise-platform` repository.
+Demo account credentials are shared privately with the MorgenFort team and are not stored in this
+public repository. Source and deployment documentation live in the private
+`MorgenFort/baitwise-platform` repository.
