@@ -3,26 +3,15 @@
 **Open the live demo:** <https://morgenfort.github.io/baitwise-demo/>
 
 This public repository contains only the compiled frontend for the BaitWise by MorgenFort live
-demo. The frontend talks to a dedicated Supabase project using its browser-safe publishable key.
-All privileged operations run through authenticated Supabase Edge Functions; no service-role or
-secret key is shipped here.
+demo. The frontend uses a dedicated Supabase project through its browser-safe publishable key.
+All privileged operations run in authenticated Supabase Edge Functions; no server secret is
+shipped here.
 
-## Try the real product
+The interface supports **English and Simplified Chinese**. Use the language switch on the sign-in
+screen or at the top of the workspace. Demo account credentials are shared privately with the
+MorgenFort team and are not stored in this public repository.
 
-The demo account credentials are provided privately to the MorgenFort team. They are not stored in
-this public repository.
+The workspace uses the safe in-app test-inbox transport. It records real simulation events and
+training completion in Postgres, but sends no external email, SMS, or phone messages.
 
-- Sign in as the demo owner to see the populated Northwind Logistics workspace, real campaign
-  metrics, the safe test inbox, people management, and activity log.
-- The workspace contains a running campaign launched by the server-side engine with real test-inbox
-  deliveries and real open/click/report/training events stored in Postgres.
-- A second invited analyst account and an unrelated outsider account were used to verify role
-  access and cross-tenant denial.
-- The safe test-inbox transport keeps simulated messages inside the product. No external email,
-  SMS, or phone message is sent.
-
-## Source
-
-The source code and deployment documentation are in the private repository
-`MorgenFort/baitwise-platform`. Rebuild with `pnpm build` and publish the resulting `dist/`
-contents here after changes.
+Source and deployment documentation live in the private `MorgenFort/baitwise-platform` repository.
